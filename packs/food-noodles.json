@@ -1,11 +1,11 @@
 {
-  "revision": 4,
+  "revision": 5,
   "packId": "food-noodles",
   "name": "Chinese Food: Noodles",
   "icon": "utensils",
   "releaseDate": "2026-06-26",
   "minApp": "2.4",
-  "whatsNew": "8 noodle dishes from across China for the Chinese Food section — beef noodle soup, zhajiangmian, biangbiang noodles, cold sesame noodles, wonton noodles, crossing-the-bridge noodles, Guilin rice noodles and liangpi.",
+  "whatsNew": "8 noodle dishes from across China for the Chinese Food section — beef noodle soup, zhajiangmian, oil-splashed noodles, cold sesame noodles, wonton noodles, crossing-the-bridge noodles, Guilin rice noodles and liangpi.",
   "content": {
     "recipes": [
       {
@@ -120,7 +120,7 @@
       },
       {
         "id": "biangbiang-noodles",
-        "name": "Biangbiang Noodles",
+        "name": "Oil-Splashed Noodles",
         "hanzi": "油泼面",
         "pinyin": "yóupō miàn",
         "categories": [
@@ -130,15 +130,15 @@
         "time": "60 min",
         "difficulty": "Medium",
         "image": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/food/biangbiang-noodles.jpg",
-        "description": "Famously wide, belt-like Shaanxi hand-pulled noodles, finished with chili, garlic and scallion under a pour of smoking-hot oil that sizzles at the table.",
+        "description": "Shaanxi hand-pulled noodles, finished with chili, garlic and scallion under a pour of smoking-hot oil that sizzles at the table.",
         "ingredients": [
-          "Hand-pulled wide noodles (flour, water, salt, rested dough)",
+          "Hand-pulled noodles (flour, water, salt, rested dough)",
           "2 tbsp chili flakes, 3 cloves garlic, 2 scallions",
           "1 tbsp soy, 1 tsp black vinegar",
           "3 tbsp very hot oil"
         ],
         "steps": [
-          "Rest a firm dough, then stretch and slap into long wide ribbons; boil until just done.",
+          "Rest a firm dough, then stretch and pull into long noodles; boil until just done.",
           "Pile the noodles in a bowl and top with chili flakes, garlic and scallion.",
           "Heat oil until smoking and pour it directly over the aromatics so they sizzle.",
           "Add soy and vinegar and toss everything together."

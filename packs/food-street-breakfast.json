@@ -1,5 +1,5 @@
 {
-  "revision": 4,
+  "revision": 5,
   "packId": "food-street-breakfast",
   "name": "Chinese Food: Street Food & Breakfast",
   "icon": "mug-hot",
@@ -12,7 +12,7 @@
         "id": "jianbing",
         "name": "Jianbing",
         "hanzi": "煎饼",
-        "pinyin": "jiānbing",
+        "pinyin": "jiānbǐng",
         "categories": [
           "breakfast",
           "street"
@@ -38,7 +38,7 @@
         "vocab": [
           {
             "hanzi": "煎饼",
-            "pinyin": "jiānbing",
+            "pinyin": "jiānbǐng",
             "english": "crepe"
           },
           {
@@ -286,7 +286,7 @@
         "id": "roujiamo",
         "name": "Roujiamo",
         "hanzi": "肉夹馍",
-        "pinyin": "ròujiābó",
+        "pinyin": "ròujiāmó",
         "categories": [
           "street",
           "pork"

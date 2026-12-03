@@ -1,5 +1,5 @@
 {
-  "revision": 4,
+  "revision": 5,
   "packId": "food-sichuan",
   "name": "Chinese Food: Sichuan Classics",
   "icon": "pepper-hot",
@@ -233,7 +233,7 @@
         "id": "laziji",
         "name": "Chongqing Chicken",
         "hanzi": "辣子鸡",
-        "pinyin": "làzǐ jī",
+        "pinyin": "làzi jī",
         "categories": [
           "chicken",
           "spicy"

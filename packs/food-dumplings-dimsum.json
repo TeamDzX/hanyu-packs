@@ -1,5 +1,5 @@
 {
-  "revision": 3,
+  "revision": 4,
   "packId": "food-dumplings-dimsum",
   "name": "Chinese Food: Dumplings & Dim Sum",
   "icon": "bowl-rice",
@@ -401,7 +401,7 @@
         "id": "egg-tarts",
         "name": "Egg Tarts",
         "hanzi": "蛋挞",
-        "pinyin": "dàntǎ",
+        "pinyin": "dàntà",
         "categories": [
           "dessert",
           "sweet"
@@ -426,7 +426,7 @@
         "vocab": [
           {
             "hanzi": "蛋挞",
-            "pinyin": "dàntǎ",
+            "pinyin": "dàntà",
             "english": "egg tart"
           },
           {

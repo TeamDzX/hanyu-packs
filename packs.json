@@ -42570,6 +42570,761 @@
       }
     },
     {
+      "packId": "space-stars",
+      "name": "Space & the Stars",
+      "icon": "rocket",
+      "minApp": "2.0",
+      "releaseDate": "2026-12-04",
+      "revision": 1,
+      "whatsNew": "Blast off with three picture-flashcard decks (Sun, Moon & Planets, Into Space, The Night Sky) and three graded stories: moon-watching at Mid-Autumn, a meteor shower at the observatory and a day on the Tiangong space station.",
+      "content": {
+        "flashcardDecks": [
+          {
+            "id": "space-planets",
+            "title": "Sun, Moon & Planets",
+            "titleCn": "太阳和行星",
+            "icon": "sun",
+            "grad": "linear-gradient(135deg,#fbbf24,#c2410c)",
+            "imgBase": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/flashcards/space-planets/",
+            "cards": [
+              {
+                "hanzi": "太阳",
+                "pinyin": "tàiyáng",
+                "meaning": "the Sun"
+              },
+              {
+                "hanzi": "月亮",
+                "pinyin": "yuèliang",
+                "meaning": "the Moon"
+              },
+              {
+                "hanzi": "地球",
+                "pinyin": "dìqiú",
+                "meaning": "Earth"
+              },
+              {
+                "hanzi": "水星",
+                "pinyin": "shuǐxīng",
+                "meaning": "Mercury"
+              },
+              {
+                "hanzi": "金星",
+                "pinyin": "jīnxīng",
+                "meaning": "Venus"
+              },
+              {
+                "hanzi": "火星",
+                "pinyin": "huǒxīng",
+                "meaning": "Mars"
+              },
+              {
+                "hanzi": "木星",
+                "pinyin": "mùxīng",
+                "meaning": "Jupiter"
+              },
+              {
+                "hanzi": "土星",
+                "pinyin": "tǔxīng",
+                "meaning": "Saturn"
+              },
+              {
+                "hanzi": "天王星",
+                "pinyin": "tiānwángxīng",
+                "meaning": "Uranus"
+              },
+              {
+                "hanzi": "海王星",
+                "pinyin": "hǎiwángxīng",
+                "meaning": "Neptune"
+              },
+              {
+                "hanzi": "星星",
+                "pinyin": "xīngxing",
+                "meaning": "star"
+              },
+              {
+                "hanzi": "行星",
+                "pinyin": "xíngxīng",
+                "meaning": "planet"
+              }
+            ]
+          },
+          {
+            "id": "space-travel",
+            "title": "Into Space",
+            "titleCn": "飞向太空",
+            "icon": "user-astronaut",
+            "grad": "linear-gradient(135deg,#60a5fa,#1e3a8a)",
+            "imgBase": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/flashcards/space-travel/",
+            "cards": [
+              {
+                "hanzi": "火箭",
+                "pinyin": "huǒjiàn",
+                "meaning": "rocket"
+              },
+              {
+                "hanzi": "发射",
+                "pinyin": "fāshè",
+                "meaning": "to launch"
+              },
+              {
+                "hanzi": "宇航员",
+                "pinyin": "yǔhángyuán",
+                "meaning": "astronaut"
+              },
+              {
+                "hanzi": "航天服",
+                "pinyin": "hángtiānfú",
+                "meaning": "spacesuit"
+              },
+              {
+                "hanzi": "飞船",
+                "pinyin": "fēichuán",
+                "meaning": "spaceship"
+              },
+              {
+                "hanzi": "空间站",
+                "pinyin": "kōngjiānzhàn",
+                "meaning": "space station"
+              },
+              {
+                "hanzi": "卫星",
+                "pinyin": "wèixīng",
+                "meaning": "satellite"
+              },
+              {
+                "hanzi": "月球车",
+                "pinyin": "yuèqiúchē",
+                "meaning": "moon rover"
+              },
+              {
+                "hanzi": "望远镜",
+                "pinyin": "wàngyuǎnjìng",
+                "meaning": "telescope"
+              },
+              {
+                "hanzi": "失重",
+                "pinyin": "shīzhòng",
+                "meaning": "weightless"
+              },
+              {
+                "hanzi": "轨道",
+                "pinyin": "guǐdào",
+                "meaning": "orbit"
+              },
+              {
+                "hanzi": "着陆",
+                "pinyin": "zhuólù",
+                "meaning": "to land"
+              }
+            ]
+          },
+          {
+            "id": "space-night-sky",
+            "title": "The Night Sky",
+            "titleCn": "夜空",
+            "icon": "meteor",
+            "grad": "linear-gradient(135deg,#a78bfa,#312e81)",
+            "imgBase": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/flashcards/space-night-sky/",
+            "cards": [
+              {
+                "hanzi": "宇宙",
+                "pinyin": "yǔzhòu",
+                "meaning": "the universe"
+              },
+              {
+                "hanzi": "太空",
+                "pinyin": "tàikōng",
+                "meaning": "outer space"
+              },
+              {
+                "hanzi": "银河",
+                "pinyin": "yínhé",
+                "meaning": "the Milky Way"
+              },
+              {
+                "hanzi": "流星",
+                "pinyin": "liúxīng",
+                "meaning": "shooting star"
+              },
+              {
+                "hanzi": "彗星",
+                "pinyin": "huìxīng",
+                "meaning": "comet"
+              },
+              {
+                "hanzi": "黑洞",
+                "pinyin": "hēidòng",
+                "meaning": "black hole"
+              },
+              {
+                "hanzi": "星座",
+                "pinyin": "xīngzuò",
+                "meaning": "constellation"
+              },
+              {
+                "hanzi": "日食",
+                "pinyin": "rìshí",
+                "meaning": "solar eclipse"
+              },
+              {
+                "hanzi": "月食",
+                "pinyin": "yuèshí",
+                "meaning": "lunar eclipse"
+              },
+              {
+                "hanzi": "陨石",
+                "pinyin": "yǔnshí",
+                "meaning": "meteorite"
+              },
+              {
+                "hanzi": "天文台",
+                "pinyin": "tiānwéntái",
+                "meaning": "observatory"
+              },
+              {
+                "hanzi": "嫦娥",
+                "pinyin": "Cháng'é",
+                "meaning": "Chang'e, the Moon goddess"
+              }
+            ]
+          }
+        ],
+        "stories": [
+          {
+            "id": "pack_space_story_moon",
+            "title": "中秋节看月亮",
+            "titleEnglish": "Moon-Watching at Mid-Autumn",
+            "titlePinyin": "Zhōngqiūjié kàn yuèliang",
+            "level": 1,
+            "theme": "<i class=\"fas fa-moon\" style=\"color:#f59e0b\"></i>",
+            "sentences": [
+              {
+                "chinese": "中秋节的晚上，我们一家人在院子里看月亮。",
+                "pinyin": "Zhōngqiūjié de wǎnshang, wǒmen yì jiā rén zài yuànzi lǐ kàn yuèliang.",
+                "english": "On the night of the Mid-Autumn Festival, our family looks at the moon in the courtyard.",
+                "words": [
+                  {
+                    "hanzi": "中秋节",
+                    "pinyin": "Zhōngqiūjié",
+                    "english": "Mid-Autumn Festival"
+                  },
+                  {
+                    "hanzi": "院子",
+                    "pinyin": "yuànzi",
+                    "english": "courtyard"
+                  },
+                  {
+                    "hanzi": "月亮",
+                    "pinyin": "yuèliang",
+                    "english": "the moon"
+                  }
+                ]
+              },
+              {
+                "chinese": "今天的月亮很大，也很圆。",
+                "pinyin": "Jīntiān de yuèliang hěn dà, yě hěn yuán.",
+                "english": "Tonight the moon is very big and very round.",
+                "words": [
+                  {
+                    "hanzi": "今天",
+                    "pinyin": "jīntiān",
+                    "english": "today"
+                  },
+                  {
+                    "hanzi": "圆",
+                    "pinyin": "yuán",
+                    "english": "round"
+                  }
+                ]
+              },
+              {
+                "chinese": "奶奶说，月亮上住着嫦娥和一只玉兔。",
+                "pinyin": "Nǎinai shuō, yuèliang shang zhùzhe Cháng'é hé yì zhī Yùtù.",
+                "english": "Grandma says Chang'e and a jade rabbit live on the moon.",
+                "words": [
+                  {
+                    "hanzi": "奶奶",
+                    "pinyin": "nǎinai",
+                    "english": "grandma"
+                  },
+                  {
+                    "hanzi": "住着",
+                    "pinyin": "zhùzhe",
+                    "english": "live (there)"
+                  },
+                  {
+                    "hanzi": "嫦娥",
+                    "pinyin": "Cháng'é",
+                    "english": "Chang'e, the Moon goddess"
+                  },
+                  {
+                    "hanzi": "玉兔",
+                    "pinyin": "Yùtù",
+                    "english": "Jade Rabbit"
+                  }
+                ]
+              },
+              {
+                "chinese": "我们一边吃月饼，一边听奶奶讲故事。",
+                "pinyin": "Wǒmen yìbiān chī yuèbǐng, yìbiān tīng nǎinai jiǎng gùshi.",
+                "english": "We eat mooncakes while we listen to Grandma tell the story.",
+                "words": [
+                  {
+                    "hanzi": "月饼",
+                    "pinyin": "yuèbǐng",
+                    "english": "mooncake"
+                  },
+                  {
+                    "hanzi": "讲故事",
+                    "pinyin": "jiǎng gùshi",
+                    "english": "tell a story"
+                  }
+                ]
+              },
+              {
+                "chinese": "爸爸说：“中国的月球车也叫‘玉兔’！”",
+                "pinyin": "Bàba shuō: “Zhōngguó de yuèqiúchē yě jiào ‘Yùtù’!”",
+                "english": "Dad says: “China's moon rover is called ‘Yutu’ too!”",
+                "words": [
+                  {
+                    "hanzi": "月球车",
+                    "pinyin": "yuèqiúchē",
+                    "english": "moon rover"
+                  },
+                  {
+                    "hanzi": "也",
+                    "pinyin": "yě",
+                    "english": "too, also"
+                  },
+                  {
+                    "hanzi": "叫",
+                    "pinyin": "jiào",
+                    "english": "to be called"
+                  }
+                ]
+              },
+              {
+                "chinese": "我看着月亮想：以后我也要去月球！",
+                "pinyin": "Wǒ kànzhe yuèliang xiǎng: yǐhòu wǒ yě yào qù yuèqiú!",
+                "english": "I look at the moon and think: one day I want to go to the Moon too!",
+                "words": [
+                  {
+                    "hanzi": "以后",
+                    "pinyin": "yǐhòu",
+                    "english": "in the future"
+                  },
+                  {
+                    "hanzi": "月球",
+                    "pinyin": "yuèqiú",
+                    "english": "the Moon"
+                  }
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "question": "What is the moon like tonight?",
+                "options": [
+                  "Small and thin",
+                  "Big and round",
+                  "Hidden by clouds",
+                  "Red"
+                ],
+                "correct": 1
+              },
+              {
+                "question": "Who lives on the moon in Grandma's story?",
+                "options": [
+                  "A dragon and a tiger",
+                  "Chang'e and a jade rabbit",
+                  "An astronaut",
+                  "Nobody"
+                ],
+                "correct": 1
+              },
+              {
+                "question": "What is China's moon rover called?",
+                "options": [
+                  "Tiangong",
+                  "Chang'e",
+                  "Yutu",
+                  "Beidou"
+                ],
+                "correct": 2
+              }
+            ],
+            "image": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/pack_space_story_moon.jpg"
+          },
+          {
+            "id": "pack_space_story_meteor",
+            "title": "看流星雨",
+            "titleEnglish": "The Meteor Shower",
+            "titlePinyin": "kàn liúxīngyǔ",
+            "level": 2,
+            "theme": "<i class=\"fas fa-meteor\" style=\"color:#8b5cf6\"></i>",
+            "sentences": [
+              {
+                "chinese": "星期六晚上，老师带我们去山上的天文台。",
+                "pinyin": "Xīngqīliù wǎnshang, lǎoshī dài wǒmen qù shān shang de tiānwéntái.",
+                "english": "On Saturday evening, our teacher takes us to the observatory up the mountain.",
+                "words": [
+                  {
+                    "hanzi": "星期六",
+                    "pinyin": "xīngqīliù",
+                    "english": "Saturday"
+                  },
+                  {
+                    "hanzi": "带",
+                    "pinyin": "dài",
+                    "english": "to take (someone)"
+                  },
+                  {
+                    "hanzi": "天文台",
+                    "pinyin": "tiānwéntái",
+                    "english": "observatory"
+                  }
+                ]
+              },
+              {
+                "chinese": "那里没有城市的灯光，天空特别黑。",
+                "pinyin": "Nàli méiyǒu chéngshì de dēngguāng, tiānkōng tèbié hēi.",
+                "english": "There are no city lights there, so the sky is really dark.",
+                "words": [
+                  {
+                    "hanzi": "城市",
+                    "pinyin": "chéngshì",
+                    "english": "city"
+                  },
+                  {
+                    "hanzi": "灯光",
+                    "pinyin": "dēngguāng",
+                    "english": "lights"
+                  },
+                  {
+                    "hanzi": "天空",
+                    "pinyin": "tiānkōng",
+                    "english": "sky"
+                  },
+                  {
+                    "hanzi": "特别",
+                    "pinyin": "tèbié",
+                    "english": "especially"
+                  }
+                ]
+              },
+              {
+                "chinese": "我们用望远镜看土星，真的能看到它的光环！",
+                "pinyin": "Wǒmen yòng wàngyuǎnjìng kàn tǔxīng, zhēnde néng kàndào tā de guānghuán!",
+                "english": "We look at Saturn through a telescope, and we really can see its rings!",
+                "words": [
+                  {
+                    "hanzi": "望远镜",
+                    "pinyin": "wàngyuǎnjìng",
+                    "english": "telescope"
+                  },
+                  {
+                    "hanzi": "土星",
+                    "pinyin": "tǔxīng",
+                    "english": "Saturn"
+                  },
+                  {
+                    "hanzi": "光环",
+                    "pinyin": "guānghuán",
+                    "english": "ring (of a planet)"
+                  }
+                ]
+              },
+              {
+                "chinese": "老师还给我们指出了北斗七星。",
+                "pinyin": "Lǎoshī hái gěi wǒmen zhǐchūle Běidǒu qīxīng.",
+                "english": "Our teacher also points out the Big Dipper to us.",
+                "words": [
+                  {
+                    "hanzi": "指出",
+                    "pinyin": "zhǐchū",
+                    "english": "to point out"
+                  },
+                  {
+                    "hanzi": "北斗七星",
+                    "pinyin": "Běidǒu qīxīng",
+                    "english": "the Big Dipper"
+                  }
+                ]
+              },
+              {
+                "chinese": "半夜，流星雨开始了：一颗、两颗、三颗……",
+                "pinyin": "Bànyè, liúxīngyǔ kāishǐ le: yì kē, liǎng kē, sān kē……",
+                "english": "At midnight the meteor shower begins: one, two, three…",
+                "words": [
+                  {
+                    "hanzi": "半夜",
+                    "pinyin": "bànyè",
+                    "english": "midnight"
+                  },
+                  {
+                    "hanzi": "流星雨",
+                    "pinyin": "liúxīngyǔ",
+                    "english": "meteor shower"
+                  },
+                  {
+                    "hanzi": "颗",
+                    "pinyin": "kē",
+                    "english": "measure word for stars"
+                  }
+                ]
+              },
+              {
+                "chinese": "我闭上眼睛，对着流星许了一个愿。",
+                "pinyin": "Wǒ bìshang yǎnjing, duìzhe liúxīng xǔle yí ge yuàn.",
+                "english": "I close my eyes and make a wish on a shooting star.",
+                "words": [
+                  {
+                    "hanzi": "闭上",
+                    "pinyin": "bìshang",
+                    "english": "to close"
+                  },
+                  {
+                    "hanzi": "眼睛",
+                    "pinyin": "yǎnjing",
+                    "english": "eyes"
+                  },
+                  {
+                    "hanzi": "流星",
+                    "pinyin": "liúxīng",
+                    "english": "shooting star"
+                  },
+                  {
+                    "hanzi": "愿",
+                    "pinyin": "yuàn",
+                    "english": "wish"
+                  }
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "question": "Why is the sky so dark at the observatory?",
+                "options": [
+                  "It is cloudy",
+                  "There are no city lights",
+                  "The moon is hidden",
+                  "It is winter"
+                ],
+                "correct": 1
+              },
+              {
+                "question": "What can they see through the telescope?",
+                "options": [
+                  "Saturn's rings",
+                  "A comet",
+                  "The Moon",
+                  "A satellite"
+                ],
+                "correct": 0
+              },
+              {
+                "question": "What does the writer do at the end?",
+                "options": [
+                  "Goes to sleep",
+                  "Takes a photo",
+                  "Makes a wish",
+                  "Phones home"
+                ],
+                "correct": 2
+              }
+            ],
+            "image": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/pack_space_story_meteor.jpg"
+          },
+          {
+            "id": "pack_space_story_tiangong",
+            "title": "天宫里的一天",
+            "titleEnglish": "A Day on the Space Station",
+            "titlePinyin": "Tiāngōng lǐ de yì tiān",
+            "level": 3,
+            "theme": "<i class=\"fas fa-user-astronaut\" style=\"color:#2563eb\"></i>",
+            "sentences": [
+              {
+                "chinese": "宇航员王丽在天宫空间站已经住了三个月了。",
+                "pinyin": "Yǔhángyuán Wáng Lì zài Tiāngōng kōngjiānzhàn yǐjīng zhùle sān ge yuè le.",
+                "english": "Astronaut Wang Li has already lived on the Tiangong space station for three months.",
+                "words": [
+                  {
+                    "hanzi": "宇航员",
+                    "pinyin": "yǔhángyuán",
+                    "english": "astronaut"
+                  },
+                  {
+                    "hanzi": "天宫",
+                    "pinyin": "Tiāngōng",
+                    "english": "Tiangong (China's space station)"
+                  },
+                  {
+                    "hanzi": "空间站",
+                    "pinyin": "kōngjiānzhàn",
+                    "english": "space station"
+                  },
+                  {
+                    "hanzi": "已经",
+                    "pinyin": "yǐjīng",
+                    "english": "already"
+                  }
+                ]
+              },
+              {
+                "chinese": "在太空里人会失重，所以她每天都飘来飘去。",
+                "pinyin": "Zài tàikōng lǐ rén huì shīzhòng, suǒyǐ tā měitiān dōu piāo lái piāo qù.",
+                "english": "In space people are weightless, so every day she floats about.",
+                "words": [
+                  {
+                    "hanzi": "太空",
+                    "pinyin": "tàikōng",
+                    "english": "outer space"
+                  },
+                  {
+                    "hanzi": "失重",
+                    "pinyin": "shīzhòng",
+                    "english": "weightless"
+                  },
+                  {
+                    "hanzi": "所以",
+                    "pinyin": "suǒyǐ",
+                    "english": "so"
+                  },
+                  {
+                    "hanzi": "飘",
+                    "pinyin": "piāo",
+                    "english": "to float"
+                  }
+                ]
+              },
+              {
+                "chinese": "吃饭的时候她要很小心，不然饭会飞走。",
+                "pinyin": "Chīfàn de shíhou tā yào hěn xiǎoxīn, bùrán fàn huì fēi zǒu.",
+                "english": "At mealtimes she has to be very careful, or her food will float away.",
+                "words": [
+                  {
+                    "hanzi": "小心",
+                    "pinyin": "xiǎoxīn",
+                    "english": "careful"
+                  },
+                  {
+                    "hanzi": "不然",
+                    "pinyin": "bùrán",
+                    "english": "otherwise"
+                  },
+                  {
+                    "hanzi": "飞走",
+                    "pinyin": "fēi zǒu",
+                    "english": "to fly away"
+                  }
+                ]
+              },
+              {
+                "chinese": "睡觉的时候，她钻进挂在墙上的睡袋里。",
+                "pinyin": "Shuìjiào de shíhou, tā zuān jìn guà zài qiáng shang de shuìdài lǐ.",
+                "english": "When she sleeps, she climbs into a sleeping bag fixed to the wall.",
+                "words": [
+                  {
+                    "hanzi": "钻进",
+                    "pinyin": "zuān jìn",
+                    "english": "to crawl into"
+                  },
+                  {
+                    "hanzi": "挂",
+                    "pinyin": "guà",
+                    "english": "to hang"
+                  },
+                  {
+                    "hanzi": "睡袋",
+                    "pinyin": "shuìdài",
+                    "english": "sleeping bag"
+                  }
+                ]
+              },
+              {
+                "chinese": "从窗户往外看，蓝色的地球美极了。",
+                "pinyin": "Cóng chuānghu wǎng wài kàn, lánsè de dìqiú měi jí le.",
+                "english": "Looking out of the window, the blue Earth is incredibly beautiful.",
+                "words": [
+                  {
+                    "hanzi": "窗户",
+                    "pinyin": "chuānghu",
+                    "english": "window"
+                  },
+                  {
+                    "hanzi": "地球",
+                    "pinyin": "dìqiú",
+                    "english": "Earth"
+                  },
+                  {
+                    "hanzi": "美极了",
+                    "pinyin": "měi jí le",
+                    "english": "extremely beautiful"
+                  }
+                ]
+              },
+              {
+                "chinese": "下个月，飞船会把她送回地球。",
+                "pinyin": "Xià ge yuè, fēichuán huì bǎ tā sòng huí dìqiú.",
+                "english": "Next month, a spaceship will take her back to Earth.",
+                "words": [
+                  {
+                    "hanzi": "下个月",
+                    "pinyin": "xià ge yuè",
+                    "english": "next month"
+                  },
+                  {
+                    "hanzi": "飞船",
+                    "pinyin": "fēichuán",
+                    "english": "spaceship"
+                  },
+                  {
+                    "hanzi": "送回",
+                    "pinyin": "sòng huí",
+                    "english": "to send back"
+                  }
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "question": "How long has Wang Li lived on the space station?",
+                "options": [
+                  "Three days",
+                  "Three weeks",
+                  "Three months",
+                  "Three years"
+                ],
+                "correct": 2
+              },
+              {
+                "question": "Why does she have to be careful at mealtimes?",
+                "options": [
+                  "The food is hot",
+                  "Her food can float away",
+                  "There is little food",
+                  "She eats too fast"
+                ],
+                "correct": 1
+              },
+              {
+                "question": "Where does she sleep?",
+                "options": [
+                  "In a bed",
+                  "In a sleeping bag on the wall",
+                  "On the floor",
+                  "In the spaceship"
+                ],
+                "correct": 1
+              }
+            ],
+            "image": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/pack_space_story_tiangong.jpg"
+          }
+        ]
+      }
+    },
+    {
       "revision": 1,
       "packId": "street-smart",
       "name": "Street Smart",

@@ -39,6 +39,7 @@ ORDER=(
   bugs-butterflies
   prepare-for-china
   chinese-medicine
+  space-stars
   street-smart
   tone-master
   parrot-talk

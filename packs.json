@@ -1,6 +1,6 @@
 {
   "catalogRevision": 1,
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "packs": [
     {
       "revision": 1,
@@ -41820,7 +41820,7 @@
       }
     },
     {
-      "revision": 2,
+      "revision": 3,
       "packId": "chinese-medicine",
       "name": "Chinese Medicine & Acupuncture",
       "icon": "mortar-pestle",

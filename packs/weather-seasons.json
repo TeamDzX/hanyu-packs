@@ -1,0 +1,780 @@
+{
+  "packId": "weather-seasons",
+  "name": "Weather & Seasons",
+  "icon": "cloud-sun-rain",
+  "minApp": "2.0",
+  "releaseDate": "2026-12-04",
+  "revision": 1,
+  "whatsNew": "Beyond sunny and rainy: three picture-flashcard decks (Weather Report, Dressing for the Weather, China's Seasons) and three graded stories: a forgotten umbrella, a Shenzhen typhoon and a first winter in Harbin.",
+  "content": {
+    "flashcardDecks": [
+      {
+        "id": "weather-report",
+        "title": "Weather Report",
+        "titleCn": "天气预报",
+        "icon": "cloud-sun-rain",
+        "grad": "linear-gradient(135deg,#7dd3fc,#0369a1)",
+        "imgBase": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/flashcards/weather-report/",
+        "cards": [
+          {
+            "hanzi": "天气预报",
+            "pinyin": "tiānqì yùbào",
+            "meaning": "weather forecast"
+          },
+          {
+            "hanzi": "多云",
+            "pinyin": "duōyún",
+            "meaning": "cloudy"
+          },
+          {
+            "hanzi": "刮风",
+            "pinyin": "guāfēng",
+            "meaning": "windy"
+          },
+          {
+            "hanzi": "打雷",
+            "pinyin": "dǎléi",
+            "meaning": "to thunder"
+          },
+          {
+            "hanzi": "闪电",
+            "pinyin": "shǎndiàn",
+            "meaning": "lightning"
+          },
+          {
+            "hanzi": "雷阵雨",
+            "pinyin": "léizhènyǔ",
+            "meaning": "thundershower"
+          },
+          {
+            "hanzi": "雾",
+            "pinyin": "wù",
+            "meaning": "fog"
+          },
+          {
+            "hanzi": "冰雹",
+            "pinyin": "bīngbáo",
+            "meaning": "hail"
+          },
+          {
+            "hanzi": "台风",
+            "pinyin": "táifēng",
+            "meaning": "typhoon"
+          },
+          {
+            "hanzi": "沙尘暴",
+            "pinyin": "shāchénbào",
+            "meaning": "sandstorm"
+          },
+          {
+            "hanzi": "温度",
+            "pinyin": "wēndù",
+            "meaning": "temperature"
+          },
+          {
+            "hanzi": "零下",
+            "pinyin": "língxià",
+            "meaning": "below zero"
+          }
+        ]
+      },
+      {
+        "id": "weather-wear",
+        "title": "Dressing for the Weather",
+        "titleCn": "穿什么",
+        "icon": "umbrella",
+        "grad": "linear-gradient(135deg,#fda4af,#be123c)",
+        "imgBase": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/flashcards/weather-wear/",
+        "cards": [
+          {
+            "hanzi": "雨伞",
+            "pinyin": "yǔsǎn",
+            "meaning": "umbrella"
+          },
+          {
+            "hanzi": "雨衣",
+            "pinyin": "yǔyī",
+            "meaning": "raincoat"
+          },
+          {
+            "hanzi": "雨鞋",
+            "pinyin": "yǔxié",
+            "meaning": "rain boots"
+          },
+          {
+            "hanzi": "太阳镜",
+            "pinyin": "tàiyángjìng",
+            "meaning": "sunglasses"
+          },
+          {
+            "hanzi": "防晒霜",
+            "pinyin": "fángshàishuāng",
+            "meaning": "sunscreen"
+          },
+          {
+            "hanzi": "羽绒服",
+            "pinyin": "yǔróngfú",
+            "meaning": "down jacket"
+          },
+          {
+            "hanzi": "扇子",
+            "pinyin": "shànzi",
+            "meaning": "hand fan"
+          },
+          {
+            "hanzi": "电风扇",
+            "pinyin": "diànfēngshàn",
+            "meaning": "electric fan"
+          },
+          {
+            "hanzi": "暖气",
+            "pinyin": "nuǎnqì",
+            "meaning": "central heating"
+          },
+          {
+            "hanzi": "热水袋",
+            "pinyin": "rèshuǐdài",
+            "meaning": "hot-water bottle"
+          },
+          {
+            "hanzi": "冰棍",
+            "pinyin": "bīnggùn",
+            "meaning": "ice lolly"
+          },
+          {
+            "hanzi": "雪人",
+            "pinyin": "xuěrén",
+            "meaning": "snowman"
+          }
+        ]
+      },
+      {
+        "id": "weather-china-seasons",
+        "title": "China's Seasons",
+        "titleCn": "中国的四季",
+        "icon": "leaf",
+        "grad": "linear-gradient(135deg,#fcd34d,#b45309)",
+        "imgBase": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/flashcards/weather-china-seasons/",
+        "cards": [
+          {
+            "hanzi": "节气",
+            "pinyin": "jiéqi",
+            "meaning": "the 24 solar terms"
+          },
+          {
+            "hanzi": "立春",
+            "pinyin": "Lìchūn",
+            "meaning": "Start of Spring"
+          },
+          {
+            "hanzi": "春暖花开",
+            "pinyin": "chūnnuǎn-huākāi",
+            "meaning": "warm spring, flowers in bloom"
+          },
+          {
+            "hanzi": "清明",
+            "pinyin": "Qīngmíng",
+            "meaning": "Qingming (spring rain, tomb-sweeping)"
+          },
+          {
+            "hanzi": "梅雨",
+            "pinyin": "méiyǔ",
+            "meaning": "plum-rain season"
+          },
+          {
+            "hanzi": "三伏天",
+            "pinyin": "sānfútiān",
+            "meaning": "hottest days of summer"
+          },
+          {
+            "hanzi": "秋高气爽",
+            "pinyin": "qiūgāo-qìshuǎng",
+            "meaning": "clear, crisp autumn weather"
+          },
+          {
+            "hanzi": "枫叶",
+            "pinyin": "fēngyè",
+            "meaning": "maple leaf"
+          },
+          {
+            "hanzi": "冬至",
+            "pinyin": "Dōngzhì",
+            "meaning": "Winter Solstice"
+          },
+          {
+            "hanzi": "冰灯",
+            "pinyin": "bīngdēng",
+            "meaning": "ice lantern"
+          },
+          {
+            "hanzi": "雾霾",
+            "pinyin": "wùmái",
+            "meaning": "smog"
+          },
+          {
+            "hanzi": "回南天",
+            "pinyin": "huínántiān",
+            "meaning": "damp \"back-south\" days, when walls drip"
+          }
+        ]
+      }
+    ],
+    "stories": [
+      {
+        "id": "pack_weather_story_umbrella",
+        "title": "忘带雨伞",
+        "titleEnglish": "The Forgotten Umbrella",
+        "titlePinyin": "wàng dài yǔsǎn",
+        "level": 1,
+        "theme": "<i class=\"fas fa-umbrella\" style=\"color:#16a34a\"></i>",
+        "sentences": [
+          {
+            "chinese": "早上天气很好，是晴天。",
+            "pinyin": "Zǎoshang tiānqì hěn hǎo, shì qíngtiān.",
+            "english": "In the morning the weather is lovely. It's a sunny day.",
+            "words": [
+              {
+                "hanzi": "早上",
+                "pinyin": "zǎoshang",
+                "english": "morning"
+              },
+              {
+                "hanzi": "天气",
+                "pinyin": "tiānqì",
+                "english": "weather"
+              },
+              {
+                "hanzi": "晴天",
+                "pinyin": "qíngtiān",
+                "english": "sunny day"
+              }
+            ]
+          },
+          {
+            "chinese": "妈妈说：“带雨伞吧，下午会下雨。”",
+            "pinyin": "Māma shuō: “Dài yǔsǎn ba, xiàwǔ huì xiàyǔ.”",
+            "english": "Mum says: “Take an umbrella. It's going to rain this afternoon.”",
+            "words": [
+              {
+                "hanzi": "带",
+                "pinyin": "dài",
+                "english": "to take"
+              },
+              {
+                "hanzi": "雨伞",
+                "pinyin": "yǔsǎn",
+                "english": "umbrella"
+              },
+              {
+                "hanzi": "下午",
+                "pinyin": "xiàwǔ",
+                "english": "afternoon"
+              },
+              {
+                "hanzi": "下雨",
+                "pinyin": "xiàyǔ",
+                "english": "to rain"
+              }
+            ]
+          },
+          {
+            "chinese": "我说：“不用！”就去上学了。",
+            "pinyin": "Wǒ shuō: “Búyòng!” jiù qù shàngxué le.",
+            "english": "I say “No need!” and set off for school.",
+            "words": [
+              {
+                "hanzi": "不用",
+                "pinyin": "búyòng",
+                "english": "no need"
+              },
+              {
+                "hanzi": "上学",
+                "pinyin": "shàngxué",
+                "english": "to go to school"
+              }
+            ]
+          },
+          {
+            "chinese": "下午放学的时候，真的下大雨了。",
+            "pinyin": "Xiàwǔ fàngxué de shíhou, zhēnde xià dàyǔ le.",
+            "english": "When school finishes in the afternoon, it really is pouring with rain.",
+            "words": [
+              {
+                "hanzi": "放学",
+                "pinyin": "fàngxué",
+                "english": "school finishes"
+              },
+              {
+                "hanzi": "真的",
+                "pinyin": "zhēnde",
+                "english": "really"
+              },
+              {
+                "hanzi": "大雨",
+                "pinyin": "dàyǔ",
+                "english": "heavy rain"
+              }
+            ]
+          },
+          {
+            "chinese": "我的同学小明说：“我们一起打我的伞吧！”",
+            "pinyin": "Wǒ de tóngxué Xiǎo Míng shuō: “Wǒmen yìqǐ dǎ wǒ de sǎn ba!”",
+            "english": "My classmate Xiao Ming says: “Let's share my umbrella!”",
+            "words": [
+              {
+                "hanzi": "同学",
+                "pinyin": "tóngxué",
+                "english": "classmate"
+              },
+              {
+                "hanzi": "一起",
+                "pinyin": "yìqǐ",
+                "english": "together"
+              },
+              {
+                "hanzi": "打",
+                "pinyin": "dǎ",
+                "english": "to hold up (an umbrella)"
+              },
+              {
+                "hanzi": "伞",
+                "pinyin": "sǎn",
+                "english": "umbrella"
+              }
+            ]
+          },
+          {
+            "chinese": "回到家，我对妈妈说：“明天我一定带雨伞！”",
+            "pinyin": "Huí dào jiā, wǒ duì māma shuō: “Míngtiān wǒ yídìng dài yǔsǎn!”",
+            "english": "Back home, I tell Mum: “Tomorrow I'll definitely take an umbrella!”",
+            "words": [
+              {
+                "hanzi": "回到家",
+                "pinyin": "huí dào jiā",
+                "english": "to get home"
+              },
+              {
+                "hanzi": "明天",
+                "pinyin": "míngtiān",
+                "english": "tomorrow"
+              },
+              {
+                "hanzi": "一定",
+                "pinyin": "yídìng",
+                "english": "definitely"
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "question": "What is the weather like in the morning?",
+            "options": [
+              "Rainy",
+              "Snowy",
+              "Sunny",
+              "Windy"
+            ],
+            "correct": 2
+          },
+          {
+            "question": "What does Mum tell her to take?",
+            "options": [
+              "A coat",
+              "An umbrella",
+              "A hat",
+              "Some water"
+            ],
+            "correct": 1
+          },
+          {
+            "question": "Who shares an umbrella with her?",
+            "options": [
+              "Her mum",
+              "Her teacher",
+              "Her classmate Xiao Ming",
+              "Nobody"
+            ],
+            "correct": 2
+          }
+        ],
+        "image": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/pack_weather_story_umbrella.jpg"
+      },
+      {
+        "id": "pack_weather_story_typhoon",
+        "title": "台风来了",
+        "titleEnglish": "The Typhoon Is Coming",
+        "titlePinyin": "táifēng lái le",
+        "level": 2,
+        "theme": "<i class=\"fas fa-wind\" style=\"color:#0284c7\"></i>",
+        "sentences": [
+          {
+            "chinese": "天气预报说，明天有台风，深圳的学校都放假。",
+            "pinyin": "Tiānqì yùbào shuō, míngtiān yǒu táifēng, Shēnzhèn de xuéxiào dōu fàngjià.",
+            "english": "The weather forecast says a typhoon is coming tomorrow, so all the schools in Shenzhen will close.",
+            "words": [
+              {
+                "hanzi": "天气预报",
+                "pinyin": "tiānqì yùbào",
+                "english": "weather forecast"
+              },
+              {
+                "hanzi": "台风",
+                "pinyin": "táifēng",
+                "english": "typhoon"
+              },
+              {
+                "hanzi": "深圳",
+                "pinyin": "Shēnzhèn",
+                "english": "Shenzhen"
+              },
+              {
+                "hanzi": "放假",
+                "pinyin": "fàngjià",
+                "english": "to have a day off"
+              }
+            ]
+          },
+          {
+            "chinese": "爸爸去超市买了很多水和面包。",
+            "pinyin": "Bàba qù chāoshì mǎile hěn duō shuǐ hé miànbāo.",
+            "english": "Dad goes to the supermarket and buys lots of water and bread.",
+            "words": [
+              {
+                "hanzi": "超市",
+                "pinyin": "chāoshì",
+                "english": "supermarket"
+              },
+              {
+                "hanzi": "面包",
+                "pinyin": "miànbāo",
+                "english": "bread"
+              }
+            ]
+          },
+          {
+            "chinese": "妈妈把阳台上的花都搬进了家里。",
+            "pinyin": "Māma bǎ yángtái shang de huā dōu bān jìnle jiā lǐ.",
+            "english": "Mum carries all the plants on the balcony indoors.",
+            "words": [
+              {
+                "hanzi": "阳台",
+                "pinyin": "yángtái",
+                "english": "balcony"
+              },
+              {
+                "hanzi": "搬",
+                "pinyin": "bān",
+                "english": "to move, to carry"
+              }
+            ]
+          },
+          {
+            "chinese": "晚上刮起了大风，雨打在窗户上，声音很大。",
+            "pinyin": "Wǎnshang guā qǐle dà fēng, yǔ dǎ zài chuānghu shang, shēngyīn hěn dà.",
+            "english": "In the evening a strong wind blows up, and the rain beats loudly on the windows.",
+            "words": [
+              {
+                "hanzi": "刮",
+                "pinyin": "guā",
+                "english": "to blow (of wind)"
+              },
+              {
+                "hanzi": "大风",
+                "pinyin": "dà fēng",
+                "english": "strong wind"
+              },
+              {
+                "hanzi": "窗户",
+                "pinyin": "chuānghu",
+                "english": "window"
+              },
+              {
+                "hanzi": "声音",
+                "pinyin": "shēngyīn",
+                "english": "sound"
+              }
+            ]
+          },
+          {
+            "chinese": "我们一家人在家里玩游戏，一点儿也不害怕。",
+            "pinyin": "Wǒmen yì jiā rén zài jiā lǐ wán yóuxì, yìdiǎnr yě bú hàipà.",
+            "english": "Our family plays games at home, and we're not scared at all.",
+            "words": [
+              {
+                "hanzi": "游戏",
+                "pinyin": "yóuxì",
+                "english": "game"
+              },
+              {
+                "hanzi": "一点儿也不",
+                "pinyin": "yìdiǎnr yě bù",
+                "english": "not at all"
+              },
+              {
+                "hanzi": "害怕",
+                "pinyin": "hàipà",
+                "english": "scared"
+              }
+            ]
+          },
+          {
+            "chinese": "第二天早上，台风走了，天上出现了一道彩虹。",
+            "pinyin": "Dì-èr tiān zǎoshang, táifēng zǒu le, tiān shang chūxiànle yí dào cǎihóng.",
+            "english": "The next morning the typhoon has gone, and a rainbow appears in the sky.",
+            "words": [
+              {
+                "hanzi": "第二天",
+                "pinyin": "dì-èr tiān",
+                "english": "the next day"
+              },
+              {
+                "hanzi": "出现",
+                "pinyin": "chūxiàn",
+                "english": "to appear"
+              },
+              {
+                "hanzi": "道",
+                "pinyin": "dào",
+                "english": "measure word for rainbows"
+              },
+              {
+                "hanzi": "彩虹",
+                "pinyin": "cǎihóng",
+                "english": "rainbow"
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "question": "Why are the schools closed?",
+            "options": [
+              "It is a holiday",
+              "A typhoon is coming",
+              "It is snowing",
+              "The teachers are ill"
+            ],
+            "correct": 1
+          },
+          {
+            "question": "What does Dad buy?",
+            "options": [
+              "Water and bread",
+              "Candles",
+              "Umbrellas",
+              "Fruit"
+            ],
+            "correct": 0
+          },
+          {
+            "question": "What appears the next morning?",
+            "options": [
+              "Snow",
+              "Fog",
+              "A rainbow",
+              "Another typhoon"
+            ],
+            "correct": 2
+          }
+        ],
+        "image": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/pack_weather_story_typhoon.jpg"
+      },
+      {
+        "id": "pack_weather_story_harbin",
+        "title": "哈尔滨的冬天",
+        "titleEnglish": "Winter in Harbin",
+        "titlePinyin": "Hā'ěrbīn de dōngtiān",
+        "level": 3,
+        "theme": "<i class=\"fas fa-snowflake\" style=\"color:#38bdf8\"></i>",
+        "sentences": [
+          {
+            "chinese": "我是广州人，从来没见过真正的雪。",
+            "pinyin": "Wǒ shì Guǎngzhōu rén, cónglái méi jiànguo zhēnzhèng de xuě.",
+            "english": "I'm from Guangzhou, and I've never seen real snow.",
+            "words": [
+              {
+                "hanzi": "广州",
+                "pinyin": "Guǎngzhōu",
+                "english": "Guangzhou"
+              },
+              {
+                "hanzi": "从来没",
+                "pinyin": "cónglái méi",
+                "english": "never (have)"
+              },
+              {
+                "hanzi": "真正",
+                "pinyin": "zhēnzhèng",
+                "english": "real"
+              },
+              {
+                "hanzi": "雪",
+                "pinyin": "xuě",
+                "english": "snow"
+              }
+            ]
+          },
+          {
+            "chinese": "寒假的时候，我和表姐去了哈尔滨。",
+            "pinyin": "Hánjià de shíhou, wǒ hé biǎojiě qùle Hā'ěrbīn.",
+            "english": "In the winter holidays, my cousin and I went to Harbin.",
+            "words": [
+              {
+                "hanzi": "寒假",
+                "pinyin": "hánjià",
+                "english": "winter holidays"
+              },
+              {
+                "hanzi": "表姐",
+                "pinyin": "biǎojiě",
+                "english": "(older female) cousin"
+              },
+              {
+                "hanzi": "哈尔滨",
+                "pinyin": "Hā'ěrbīn",
+                "english": "Harbin"
+              }
+            ]
+          },
+          {
+            "chinese": "一下飞机，温度是零下二十五度，冷得我说不出话来。",
+            "pinyin": "Yí xià fēijī, wēndù shì língxià èrshíwǔ dù, lěng de wǒ shuō bu chū huà lái.",
+            "english": "As soon as we got off the plane, it was minus twenty-five degrees. I was so cold I couldn't speak.",
+            "words": [
+              {
+                "hanzi": "下飞机",
+                "pinyin": "xià fēijī",
+                "english": "to get off the plane"
+              },
+              {
+                "hanzi": "温度",
+                "pinyin": "wēndù",
+                "english": "temperature"
+              },
+              {
+                "hanzi": "零下",
+                "pinyin": "língxià",
+                "english": "below zero"
+              },
+              {
+                "hanzi": "度",
+                "pinyin": "dù",
+                "english": "degree"
+              },
+              {
+                "hanzi": "说不出话来",
+                "pinyin": "shuō bu chū huà lái",
+                "english": "to be unable to speak"
+              }
+            ]
+          },
+          {
+            "chinese": "表姐给我买了一件很厚的羽绒服。",
+            "pinyin": "Biǎojiě gěi wǒ mǎile yí jiàn hěn hòu de yǔróngfú.",
+            "english": "My cousin bought me a very thick down jacket.",
+            "words": [
+              {
+                "hanzi": "厚",
+                "pinyin": "hòu",
+                "english": "thick"
+              },
+              {
+                "hanzi": "羽绒服",
+                "pinyin": "yǔróngfú",
+                "english": "down jacket"
+              }
+            ]
+          },
+          {
+            "chinese": "晚上我们去看冰灯，五颜六色的冰灯漂亮极了。",
+            "pinyin": "Wǎnshang wǒmen qù kàn bīngdēng, wǔyán-liùsè de bīngdēng piàoliang jí le.",
+            "english": "In the evening we went to see the ice lanterns. The many-coloured ice lanterns were stunning.",
+            "words": [
+              {
+                "hanzi": "冰灯",
+                "pinyin": "bīngdēng",
+                "english": "ice lantern"
+              },
+              {
+                "hanzi": "五颜六色",
+                "pinyin": "wǔyán-liùsè",
+                "english": "many-coloured"
+              },
+              {
+                "hanzi": "漂亮极了",
+                "pinyin": "piàoliang jí le",
+                "english": "extremely beautiful"
+              }
+            ]
+          },
+          {
+            "chinese": "我在雪地里堆了一个雪人，还给它戴上了我的帽子。",
+            "pinyin": "Wǒ zài xuědì lǐ duīle yí ge xuěrén, hái gěi tā dài shangle wǒ de màozi.",
+            "english": "I built a snowman in the snow and even put my hat on it.",
+            "words": [
+              {
+                "hanzi": "雪地",
+                "pinyin": "xuědì",
+                "english": "snowy ground"
+              },
+              {
+                "hanzi": "堆",
+                "pinyin": "duī",
+                "english": "to pile up, to build"
+              },
+              {
+                "hanzi": "雪人",
+                "pinyin": "xuěrén",
+                "english": "snowman"
+              },
+              {
+                "hanzi": "戴上",
+                "pinyin": "dài shang",
+                "english": "to put on"
+              },
+              {
+                "hanzi": "帽子",
+                "pinyin": "màozi",
+                "english": "hat"
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "question": "Where is the writer from?",
+            "options": [
+              "Harbin",
+              "Beijing",
+              "Guangzhou",
+              "Shanghai"
+            ],
+            "correct": 2
+          },
+          {
+            "question": "What was the temperature in Harbin?",
+            "options": [
+              "Minus five",
+              "Minus fifteen",
+              "Minus twenty-five",
+              "Zero"
+            ],
+            "correct": 2
+          },
+          {
+            "question": "What did the cousin buy?",
+            "options": [
+              "A hat",
+              "A thick down jacket",
+              "Gloves",
+              "Boots"
+            ],
+            "correct": 1
+          }
+        ],
+        "image": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/pack_weather_story_harbin.jpg"
+      }
+    ]
+  }
+}

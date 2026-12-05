@@ -40,6 +40,7 @@ ORDER=(
   prepare-for-china
   chinese-medicine
   space-stars
+  weather-seasons
   street-smart
   tone-master
   parrot-talk

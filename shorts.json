@@ -538,5 +538,80 @@
     "en": "hare"
    }
   ]
+ },
+ {
+  "id": "sky",
+  "title": "Out of the sky",
+  "seconds": 27,
+  "chars": [
+   {
+    "c": "雨",
+    "py": "yǔ",
+    "en": "rain",
+    "how": "A picture of rain falling from a cloud"
+   },
+   {
+    "c": "雪",
+    "py": "xuě",
+    "en": "snow",
+    "how": "Rain (雨) + hand (彐)"
+   },
+   {
+    "c": "雷",
+    "py": "léi",
+    "en": "thunder",
+    "how": "Rain (雨) + field (田)"
+   }
+  ]
+ },
+ {
+  "id": "mouth",
+  "title": "Who's making that noise?",
+  "seconds": 25,
+  "chars": [
+   {
+    "c": "口",
+    "py": "kǒu",
+    "en": "mouth",
+    "how": "A picture of an open mouth"
+   },
+   {
+    "c": "吠",
+    "py": "fèi",
+    "en": "to bark",
+    "how": "Mouth (口) + dog (犬)"
+   },
+   {
+    "c": "鸣",
+    "py": "míng",
+    "en": "birdsong",
+    "how": "Mouth (口) + bird (鸟)"
+   }
+  ]
+ },
+ {
+  "id": "mountain",
+  "title": "Mountains and islands",
+  "seconds": 27,
+  "chars": [
+   {
+    "c": "山",
+    "py": "shān",
+    "en": "mountain",
+    "how": "A picture of three mountain peaks"
+   },
+   {
+    "c": "岩",
+    "py": "yán",
+    "en": "rock",
+    "how": "Mountain (山) + stone (石)"
+   },
+   {
+    "c": "岛",
+    "py": "dǎo",
+    "en": "island",
+    "how": "Bird (鸟) + mountain (山)"
+   }
+  ]
  }
 ]

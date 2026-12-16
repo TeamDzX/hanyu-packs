@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Hanyu clip player</title>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}iframe{position:absolute;inset:0;width:100%;height:100%;border:0}</style>
+</head><body>
+<script>
+// Hanyu's clip player relay. YouTube's embed refuses pages with no web address
+// (error 153), and the iOS app's pages have none, so the app frames this page
+// and this page frames YouTube. Messages are passed through in both directions.
+(function(){
+  var id = new URLSearchParams(location.search).get('v') || '';
+  if (!/^[A-Za-z0-9_-]{11}$/.test(id)) return;
+  var f = document.createElement('iframe');
+  f.src = 'https://www.youtube.com/embed/' + id + '?autoplay=1&playsinline=1&controls=0&loop=1&playlist=' + id +
+          '&rel=0&modestbranding=1&iv_load_policy=3&fs=0&disablekb=1&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
+  f.allow = 'autoplay; encrypted-media; fullscreen';
+  f.title = 'Clip';
+  document.body.appendChild(f);
+  window.addEventListener('message', function(e){
+    if (e.source === f.contentWindow) { if (parent !== window) parent.postMessage(e.data, '*'); }
+    else if (e.source === parent) { try { f.contentWindow.postMessage(e.data, 'https://www.youtube.com'); } catch(_){} }
+  });
+})();
+</script>
+</body></html>

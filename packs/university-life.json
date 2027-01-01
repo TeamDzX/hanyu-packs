@@ -1,0 +1,1662 @@
+{
+  "revision": 1,
+  "packId": "university-life",
+  "name": "University Life",
+  "icon": "graduation-cap",
+  "releaseDate": "2027-01-01",
+  "minApp": "3.5",
+  "whatsNew": "Mandarin for campus life: three picture-flashcard decks, three graded stories, two manga dialogues (ordering between lectures and joining a study group) and practice sentences for everyday student situations.",
+  "banner": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/packbanners/university-life.jpg",
+  "content": {
+    "flashcardDecks": [
+      {
+        "id": "campus",
+        "title": "Campus & Classes",
+        "titleCn": "校园与课堂",
+        "icon": "university",
+        "grad": "linear-gradient(135deg,#38bdf8,#4338ca)",
+        "imgBase": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/flashcards/campus/",
+        "cards": [
+          {
+            "hanzi": "大学生",
+            "pinyin": "dàxuéshēng",
+            "meaning": "university student"
+          },
+          {
+            "hanzi": "校园",
+            "pinyin": "xiàoyuán",
+            "meaning": "campus"
+          },
+          {
+            "hanzi": "教授",
+            "pinyin": "jiàoshòu",
+            "meaning": "professor"
+          },
+          {
+            "hanzi": "专业",
+            "pinyin": "zhuānyè",
+            "meaning": "major; degree subject"
+          },
+          {
+            "hanzi": "学期",
+            "pinyin": "xuéqī",
+            "meaning": "term; semester"
+          },
+          {
+            "hanzi": "选课",
+            "pinyin": "xuǎnkè",
+            "meaning": "to choose courses"
+          },
+          {
+            "hanzi": "学分",
+            "pinyin": "xuéfēn",
+            "meaning": "course credit"
+          },
+          {
+            "hanzi": "讲座",
+            "pinyin": "jiǎngzuò",
+            "meaning": "talk; guest lecture"
+          },
+          {
+            "hanzi": "笔记",
+            "pinyin": "bǐjì",
+            "meaning": "notes"
+          },
+          {
+            "hanzi": "论文",
+            "pinyin": "lùnwén",
+            "meaning": "essay; dissertation"
+          },
+          {
+            "hanzi": "截止日期",
+            "pinyin": "jiézhǐ rìqī",
+            "meaning": "deadline"
+          },
+          {
+            "hanzi": "小组作业",
+            "pinyin": "xiǎozǔ zuòyè",
+            "meaning": "group project"
+          },
+          {
+            "hanzi": "期末考试",
+            "pinyin": "qīmò kǎoshì",
+            "meaning": "end-of-term exam"
+          },
+          {
+            "hanzi": "自习室",
+            "pinyin": "zìxíshì",
+            "meaning": "study room"
+          },
+          {
+            "hanzi": "社团",
+            "pinyin": "shètuán",
+            "meaning": "student society; club"
+          },
+          {
+            "hanzi": "奖学金",
+            "pinyin": "jiǎngxuéjīn",
+            "meaning": "scholarship"
+          }
+        ]
+      },
+      {
+        "id": "student-living",
+        "title": "Living on Campus",
+        "titleCn": "校园生活",
+        "icon": "home",
+        "grad": "linear-gradient(135deg,#fbbf24,#ea580c)",
+        "imgBase": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/flashcards/student-living/",
+        "cards": [
+          {
+            "hanzi": "室友",
+            "pinyin": "shìyǒu",
+            "meaning": "roommate; flatmate"
+          },
+          {
+            "hanzi": "搬家",
+            "pinyin": "bānjiā",
+            "meaning": "to move house"
+          },
+          {
+            "hanzi": "合租",
+            "pinyin": "hézū",
+            "meaning": "to share a rented flat"
+          },
+          {
+            "hanzi": "钥匙",
+            "pinyin": "yàoshi",
+            "meaning": "key"
+          },
+          {
+            "hanzi": "洗衣房",
+            "pinyin": "xǐyīfáng",
+            "meaning": "laundry room"
+          },
+          {
+            "hanzi": "房租",
+            "pinyin": "fángzū",
+            "meaning": "rent"
+          },
+          {
+            "hanzi": "学费",
+            "pinyin": "xuéfèi",
+            "meaning": "tuition fees"
+          },
+          {
+            "hanzi": "生活费",
+            "pinyin": "shēnghuófèi",
+            "meaning": "living expenses"
+          },
+          {
+            "hanzi": "兼职",
+            "pinyin": "jiānzhí",
+            "meaning": "part-time job"
+          },
+          {
+            "hanzi": "实习",
+            "pinyin": "shíxí",
+            "meaning": "internship"
+          },
+          {
+            "hanzi": "校园卡",
+            "pinyin": "xiàoyuánkǎ",
+            "meaning": "campus card"
+          },
+          {
+            "hanzi": "排队",
+            "pinyin": "páiduì",
+            "meaning": "to queue"
+          },
+          {
+            "hanzi": "打包",
+            "pinyin": "dǎbāo",
+            "meaning": "to get food to take away"
+          },
+          {
+            "hanzi": "套餐",
+            "pinyin": "tàocān",
+            "meaning": "set meal"
+          },
+          {
+            "hanzi": "二手书",
+            "pinyin": "èrshǒu shū",
+            "meaning": "second-hand book"
+          },
+          {
+            "hanzi": "省钱",
+            "pinyin": "shěngqián",
+            "meaning": "to save money"
+          }
+        ]
+      },
+      {
+        "id": "student-talk",
+        "title": "Student Talk",
+        "titleCn": "学生口头语",
+        "icon": "comments",
+        "grad": "linear-gradient(135deg,#f472b6,#7c3aed)",
+        "imgBase": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/flashcards/student-talk/",
+        "cards": [
+          {
+            "hanzi": "早八",
+            "pinyin": "zǎobā",
+            "meaning": "an 8 a.m. class (slang)"
+          },
+          {
+            "hanzi": "占座",
+            "pinyin": "zhànzuò",
+            "meaning": "to save a seat"
+          },
+          {
+            "hanzi": "逃课",
+            "pinyin": "táokè",
+            "meaning": "to skip class"
+          },
+          {
+            "hanzi": "熬夜",
+            "pinyin": "áoyè",
+            "meaning": "to stay up late"
+          },
+          {
+            "hanzi": "通宵",
+            "pinyin": "tōngxiāo",
+            "meaning": "all night; an all-nighter"
+          },
+          {
+            "hanzi": "补觉",
+            "pinyin": "bǔjiào",
+            "meaning": "to catch up on sleep"
+          },
+          {
+            "hanzi": "赶论文",
+            "pinyin": "gǎn lùnwén",
+            "meaning": "to rush to finish an essay"
+          },
+          {
+            "hanzi": "临时抱佛脚",
+            "pinyin": "línshí bào fójiǎo",
+            "meaning": "to cram at the last minute"
+          },
+          {
+            "hanzi": "挂科",
+            "pinyin": "guàkē",
+            "meaning": "to fail a course (slang)"
+          },
+          {
+            "hanzi": "学霸",
+            "pinyin": "xuébà",
+            "meaning": "top student (slang)"
+          },
+          {
+            "hanzi": "拖延症",
+            "pinyin": "tuōyánzhèng",
+            "meaning": "chronic procrastination"
+          },
+          {
+            "hanzi": "犯困",
+            "pinyin": "fànkùn",
+            "meaning": "to feel sleepy"
+          },
+          {
+            "hanzi": "请客",
+            "pinyin": "qǐngkè",
+            "meaning": "to treat someone to a meal"
+          },
+          {
+            "hanzi": "聚餐",
+            "pinyin": "jùcān",
+            "meaning": "to have a group meal"
+          }
+        ]
+      }
+    ],
+    "stories": [
+      {
+        "id": "pack_uni_story_move",
+        "title": "搬进宿舍",
+        "titlePinyin": "bān jìn sùshè",
+        "titleEnglish": "Moving In",
+        "level": 1,
+        "theme": "<i class=\"fas fa-box-open\" style=\"color:#ea580c\"></i>",
+        "image": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/pack_uni_story_move.jpg",
+        "sentences": [
+          {
+            "chinese": "今天我搬进大学宿舍。",
+            "pinyin": "Jīntiān wǒ bān jìn dàxué sùshè.",
+            "english": "Today I am moving into my university dormitory.",
+            "words": [
+              {
+                "hanzi": "搬进",
+                "pinyin": "bān jìn",
+                "english": "to move into"
+              },
+              {
+                "hanzi": "大学",
+                "pinyin": "dàxué",
+                "english": "university"
+              },
+              {
+                "hanzi": "宿舍",
+                "pinyin": "sùshè",
+                "english": "dormitory"
+              }
+            ]
+          },
+          {
+            "chinese": "我的箱子很大，也很重。",
+            "pinyin": "Wǒ de xiāngzi hěn dà, yě hěn zhòng.",
+            "english": "My suitcase is big, and heavy too.",
+            "words": [
+              {
+                "hanzi": "箱子",
+                "pinyin": "xiāngzi",
+                "english": "suitcase; box"
+              },
+              {
+                "hanzi": "重",
+                "pinyin": "zhòng",
+                "english": "heavy"
+              }
+            ]
+          },
+          {
+            "chinese": "房间不大，可是很干净。",
+            "pinyin": "Fángjiān bú dà, kěshì hěn gānjìng.",
+            "english": "The room is not big, but it is very clean.",
+            "words": [
+              {
+                "hanzi": "房间",
+                "pinyin": "fángjiān",
+                "english": "room"
+              },
+              {
+                "hanzi": "可是",
+                "pinyin": "kěshì",
+                "english": "but"
+              },
+              {
+                "hanzi": "干净",
+                "pinyin": "gānjìng",
+                "english": "clean"
+              }
+            ]
+          },
+          {
+            "chinese": "我的室友叫小雨，她学音乐。",
+            "pinyin": "Wǒ de shìyǒu jiào Xiǎoyǔ, tā xué yīnyuè.",
+            "english": "My roommate is called Xiaoyu. She studies music.",
+            "words": [
+              {
+                "hanzi": "室友",
+                "pinyin": "shìyǒu",
+                "english": "roommate"
+              },
+              {
+                "hanzi": "叫",
+                "pinyin": "jiào",
+                "english": "to be called"
+              },
+              {
+                "hanzi": "音乐",
+                "pinyin": "yīnyuè",
+                "english": "music"
+              }
+            ]
+          },
+          {
+            "chinese": "她帮我拿箱子，还请我喝茶。",
+            "pinyin": "Tā bāng wǒ ná xiāngzi, hái qǐng wǒ hē chá.",
+            "english": "She helps me with my suitcase and even makes me tea.",
+            "words": [
+              {
+                "hanzi": "帮",
+                "pinyin": "bāng",
+                "english": "to help"
+              },
+              {
+                "hanzi": "拿",
+                "pinyin": "ná",
+                "english": "to carry; to take"
+              },
+              {
+                "hanzi": "请",
+                "pinyin": "qǐng",
+                "english": "to treat; to invite"
+              },
+              {
+                "hanzi": "喝茶",
+                "pinyin": "hē chá",
+                "english": "to drink tea"
+              }
+            ]
+          },
+          {
+            "chinese": "晚上，我们一起去食堂吃饭。",
+            "pinyin": "Wǎnshang, wǒmen yìqǐ qù shítáng chīfàn.",
+            "english": "In the evening we go to the canteen together to eat.",
+            "words": [
+              {
+                "hanzi": "晚上",
+                "pinyin": "wǎnshang",
+                "english": "evening"
+              },
+              {
+                "hanzi": "一起",
+                "pinyin": "yìqǐ",
+                "english": "together"
+              },
+              {
+                "hanzi": "食堂",
+                "pinyin": "shítáng",
+                "english": "canteen"
+              },
+              {
+                "hanzi": "吃饭",
+                "pinyin": "chīfàn",
+                "english": "to eat a meal"
+              }
+            ]
+          },
+          {
+            "chinese": "现在我不想家了。",
+            "pinyin": "Xiànzài wǒ bù xiǎng jiā le.",
+            "english": "Now I am not homesick any more.",
+            "words": [
+              {
+                "hanzi": "现在",
+                "pinyin": "xiànzài",
+                "english": "now"
+              },
+              {
+                "hanzi": "想家",
+                "pinyin": "xiǎng jiā",
+                "english": "to be homesick"
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "question": "What is the room like?",
+            "options": [
+              "Big and bright",
+              "Small but clean",
+              "Old and cold",
+              "Noisy"
+            ],
+            "correct": 1
+          },
+          {
+            "question": "What does Xiaoyu study?",
+            "options": [
+              "Maths",
+              "Biology",
+              "Music",
+              "History"
+            ],
+            "correct": 2
+          },
+          {
+            "question": "Where do they go in the evening?",
+            "options": [
+              "The canteen",
+              "The library",
+              "A café",
+              "The cinema"
+            ],
+            "correct": 0
+          }
+        ]
+      },
+      {
+        "id": "pack_uni_story_essay",
+        "title": "明天交论文",
+        "titlePinyin": "míngtiān jiāo lùnwén",
+        "titleEnglish": "Essay Due Tomorrow",
+        "level": 2,
+        "theme": "<i class=\"fas fa-laptop\" style=\"color:#7c3aed\"></i>",
+        "image": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/pack_uni_story_essay.jpg",
+        "sentences": [
+          {
+            "chinese": "我的论文明天中午十二点要交。",
+            "pinyin": "Wǒ de lùnwén míngtiān zhōngwǔ shí'èr diǎn yào jiāo.",
+            "english": "My essay is due at twelve noon tomorrow.",
+            "words": [
+              {
+                "hanzi": "论文",
+                "pinyin": "lùnwén",
+                "english": "essay"
+              },
+              {
+                "hanzi": "中午",
+                "pinyin": "zhōngwǔ",
+                "english": "noon"
+              },
+              {
+                "hanzi": "交",
+                "pinyin": "jiāo",
+                "english": "to hand in"
+              }
+            ]
+          },
+          {
+            "chinese": "我两个星期以前就知道了，可是一直没写。",
+            "pinyin": "Wǒ liǎng ge xīngqī yǐqián jiù zhīdào le, kěshì yìzhí méi xiě.",
+            "english": "I have known for two weeks, but I still had not written it.",
+            "words": [
+              {
+                "hanzi": "星期",
+                "pinyin": "xīngqī",
+                "english": "week"
+              },
+              {
+                "hanzi": "以前",
+                "pinyin": "yǐqián",
+                "english": "ago; before"
+              },
+              {
+                "hanzi": "知道",
+                "pinyin": "zhīdào",
+                "english": "to know"
+              },
+              {
+                "hanzi": "一直",
+                "pinyin": "yìzhí",
+                "english": "all along"
+              }
+            ]
+          },
+          {
+            "chinese": "晚上八点，我打开电脑，写了一个题目。",
+            "pinyin": "Wǎnshang bā diǎn, wǒ dǎkāi diànnǎo, xiě le yí ge tímù.",
+            "english": "At eight in the evening I turned on my computer and wrote a title.",
+            "words": [
+              {
+                "hanzi": "打开",
+                "pinyin": "dǎkāi",
+                "english": "to open; to turn on"
+              },
+              {
+                "hanzi": "电脑",
+                "pinyin": "diànnǎo",
+                "english": "computer"
+              },
+              {
+                "hanzi": "题目",
+                "pinyin": "tímù",
+                "english": "title"
+              }
+            ]
+          },
+          {
+            "chinese": "然后我洗了衣服，又打扫了房间，就是没写论文。",
+            "pinyin": "Ránhòu wǒ xǐ le yīfu, yòu dǎsǎo le fángjiān, jiùshì méi xiě lùnwén.",
+            "english": "Then I did my laundry and cleaned my room. I did everything except write the essay.",
+            "words": [
+              {
+                "hanzi": "然后",
+                "pinyin": "ránhòu",
+                "english": "then"
+              },
+              {
+                "hanzi": "洗",
+                "pinyin": "xǐ",
+                "english": "to wash"
+              },
+              {
+                "hanzi": "衣服",
+                "pinyin": "yīfu",
+                "english": "clothes"
+              },
+              {
+                "hanzi": "打扫",
+                "pinyin": "dǎsǎo",
+                "english": "to clean"
+              }
+            ]
+          },
+          {
+            "chinese": "十一点，室友给我一杯咖啡，说：“先写五百个字吧。”",
+            "pinyin": "Shíyī diǎn, shìyǒu gěi wǒ yì bēi kāfēi, shuō: “Xiān xiě wǔbǎi ge zì ba.”",
+            "english": "At eleven my roommate gave me a coffee and said, “Just write five hundred characters first.”",
+            "words": [
+              {
+                "hanzi": "给",
+                "pinyin": "gěi",
+                "english": "to give"
+              },
+              {
+                "hanzi": "咖啡",
+                "pinyin": "kāfēi",
+                "english": "coffee"
+              },
+              {
+                "hanzi": "先",
+                "pinyin": "xiān",
+                "english": "first"
+              },
+              {
+                "hanzi": "字",
+                "pinyin": "zì",
+                "english": "character; word"
+              }
+            ]
+          },
+          {
+            "chinese": "我写完五百个字，又写了五百个。",
+            "pinyin": "Wǒ xiě wán wǔbǎi ge zì, yòu xiě le wǔbǎi ge.",
+            "english": "I finished five hundred characters, then wrote five hundred more.",
+            "words": [
+              {
+                "hanzi": "写完",
+                "pinyin": "xiě wán",
+                "english": "to finish writing"
+              },
+              {
+                "hanzi": "又",
+                "pinyin": "yòu",
+                "english": "again"
+              }
+            ]
+          },
+          {
+            "chinese": "早上六点，论文写完了，我也困极了。",
+            "pinyin": "Zǎoshang liù diǎn, lùnwén xiě wán le, wǒ yě kùn jí le.",
+            "english": "At six in the morning the essay was finished, and I was exhausted.",
+            "words": [
+              {
+                "hanzi": "早上",
+                "pinyin": "zǎoshang",
+                "english": "morning"
+              },
+              {
+                "hanzi": "困",
+                "pinyin": "kùn",
+                "english": "sleepy"
+              },
+              {
+                "hanzi": "极了",
+                "pinyin": "jí le",
+                "english": "extremely"
+              }
+            ]
+          },
+          {
+            "chinese": "下次我一定早点儿开始。不过，上次我也是这么说的。",
+            "pinyin": "Xiàcì wǒ yídìng zǎo diǎnr kāishǐ. Búguò, shàngcì wǒ yě shì zhème shuō de.",
+            "english": "Next time I will definitely start earlier. But then, that is what I said last time too.",
+            "words": [
+              {
+                "hanzi": "下次",
+                "pinyin": "xiàcì",
+                "english": "next time"
+              },
+              {
+                "hanzi": "一定",
+                "pinyin": "yídìng",
+                "english": "definitely"
+              },
+              {
+                "hanzi": "开始",
+                "pinyin": "kāishǐ",
+                "english": "to start"
+              },
+              {
+                "hanzi": "不过",
+                "pinyin": "búguò",
+                "english": "but; however"
+              },
+              {
+                "hanzi": "上次",
+                "pinyin": "shàngcì",
+                "english": "last time"
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "question": "When is the essay due?",
+            "options": [
+              "Midnight tonight",
+              "Six tomorrow morning",
+              "Noon tomorrow",
+              "In two weeks"
+            ],
+            "correct": 2
+          },
+          {
+            "question": "What did the writer do after writing the title?",
+            "options": [
+              "Laundry and cleaning",
+              "Went to sleep",
+              "Called a friend",
+              "Went to the library"
+            ],
+            "correct": 0
+          },
+          {
+            "question": "What advice did the roommate give?",
+            "options": [
+              "Give up and sleep",
+              "Ask for more time",
+              "Write the title again",
+              "Write five hundred characters first"
+            ],
+            "correct": 3
+          }
+        ]
+      },
+      {
+        "id": "pack_uni_story_library",
+        "title": "图书馆的一天",
+        "titlePinyin": "túshūguǎn de yì tiān",
+        "titleEnglish": "A Day at the Library",
+        "level": 3,
+        "theme": "<i class=\"fas fa-book-reader\" style=\"color:#0369a1\"></i>",
+        "image": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/pack_uni_story_library.jpg",
+        "sentences": [
+          {
+            "chinese": "期末考试快到了，图书馆里几乎没有空座位。",
+            "pinyin": "Qīmò kǎoshì kuài dào le, túshūguǎn lǐ jīhū méiyǒu kòng zuòwèi.",
+            "english": "End-of-term exams are nearly here, and there is hardly an empty seat in the library.",
+            "words": [
+              {
+                "hanzi": "期末考试",
+                "pinyin": "qīmò kǎoshì",
+                "english": "end-of-term exam"
+              },
+              {
+                "hanzi": "图书馆",
+                "pinyin": "túshūguǎn",
+                "english": "library"
+              },
+              {
+                "hanzi": "几乎",
+                "pinyin": "jīhū",
+                "english": "almost"
+              },
+              {
+                "hanzi": "空",
+                "pinyin": "kòng",
+                "english": "empty; free"
+              },
+              {
+                "hanzi": "座位",
+                "pinyin": "zuòwèi",
+                "english": "seat"
+              }
+            ]
+          },
+          {
+            "chinese": "我七点半就去排队，终于在窗边找到了一个座位。",
+            "pinyin": "Wǒ qī diǎn bàn jiù qù páiduì, zhōngyú zài chuāngbiān zhǎodào le yí ge zuòwèi.",
+            "english": "I was in the queue by half past seven, and finally found a seat by the window.",
+            "words": [
+              {
+                "hanzi": "排队",
+                "pinyin": "páiduì",
+                "english": "to queue"
+              },
+              {
+                "hanzi": "终于",
+                "pinyin": "zhōngyú",
+                "english": "finally"
+              },
+              {
+                "hanzi": "窗边",
+                "pinyin": "chuāngbiān",
+                "english": "by the window"
+              },
+              {
+                "hanzi": "找到",
+                "pinyin": "zhǎodào",
+                "english": "to find"
+              }
+            ]
+          },
+          {
+            "chinese": "我把手机放进书包里，决定两个小时不看它。",
+            "pinyin": "Wǒ bǎ shǒujī fàng jìn shūbāo lǐ, juédìng liǎng ge xiǎoshí bú kàn tā.",
+            "english": "I put my phone in my bag and decided not to look at it for two hours.",
+            "words": [
+              {
+                "hanzi": "手机",
+                "pinyin": "shǒujī",
+                "english": "mobile phone"
+              },
+              {
+                "hanzi": "放进",
+                "pinyin": "fàng jìn",
+                "english": "to put into"
+              },
+              {
+                "hanzi": "书包",
+                "pinyin": "shūbāo",
+                "english": "school bag"
+              },
+              {
+                "hanzi": "决定",
+                "pinyin": "juédìng",
+                "english": "to decide"
+              }
+            ]
+          },
+          {
+            "chinese": "十分钟以后，我就开始想：会不会有人给我发消息？",
+            "pinyin": "Shí fēnzhōng yǐhòu, wǒ jiù kāishǐ xiǎng: huì bu huì yǒu rén gěi wǒ fā xiāoxi?",
+            "english": "Ten minutes later I was already wondering: might someone have messaged me?",
+            "words": [
+              {
+                "hanzi": "分钟",
+                "pinyin": "fēnzhōng",
+                "english": "minute"
+              },
+              {
+                "hanzi": "以后",
+                "pinyin": "yǐhòu",
+                "english": "after; later"
+              },
+              {
+                "hanzi": "发消息",
+                "pinyin": "fā xiāoxi",
+                "english": "to send a message"
+              }
+            ]
+          },
+          {
+            "chinese": "坐在对面的同学看出来了，笑着递给我一张纸条。",
+            "pinyin": "Zuò zài duìmiàn de tóngxué kàn chūlái le, xiào zhe dì gěi wǒ yì zhāng zhǐtiáo.",
+            "english": "The student sitting opposite noticed, smiled, and passed me a note.",
+            "words": [
+              {
+                "hanzi": "对面",
+                "pinyin": "duìmiàn",
+                "english": "opposite"
+              },
+              {
+                "hanzi": "同学",
+                "pinyin": "tóngxué",
+                "english": "fellow student"
+              },
+              {
+                "hanzi": "看出来",
+                "pinyin": "kàn chūlái",
+                "english": "to notice; to work out"
+              },
+              {
+                "hanzi": "递给",
+                "pinyin": "dì gěi",
+                "english": "to pass to"
+              },
+              {
+                "hanzi": "纸条",
+                "pinyin": "zhǐtiáo",
+                "english": "note; slip of paper"
+              }
+            ]
+          },
+          {
+            "chinese": "上面写着：“我也想看手机。我们一起坚持到十二点，怎么样？”",
+            "pinyin": "Shàngmiàn xiě zhe: “Wǒ yě xiǎng kàn shǒujī. Wǒmen yìqǐ jiānchí dào shí'èr diǎn, zěnmeyàng?”",
+            "english": "It said, “I want to look at my phone too. Shall we both hold out until twelve?”",
+            "words": [
+              {
+                "hanzi": "上面",
+                "pinyin": "shàngmiàn",
+                "english": "on it; on top"
+              },
+              {
+                "hanzi": "坚持",
+                "pinyin": "jiānchí",
+                "english": "to keep going; to hold out"
+              },
+              {
+                "hanzi": "怎么样",
+                "pinyin": "zěnmeyàng",
+                "english": "how about it?"
+              }
+            ]
+          },
+          {
+            "chinese": "中午，我们一起去食堂吃饭，才发现我们学的是同一个专业。",
+            "pinyin": "Zhōngwǔ, wǒmen yìqǐ qù shítáng chīfàn, cái fāxiàn wǒmen xué de shì tóng yí ge zhuānyè.",
+            "english": "At noon we ate together at the canteen, and only then found out we were doing the same degree.",
+            "words": [
+              {
+                "hanzi": "发现",
+                "pinyin": "fāxiàn",
+                "english": "to discover"
+              },
+              {
+                "hanzi": "同一个",
+                "pinyin": "tóng yí ge",
+                "english": "the same"
+              },
+              {
+                "hanzi": "专业",
+                "pinyin": "zhuānyè",
+                "english": "major; degree subject"
+              }
+            ]
+          },
+          {
+            "chinese": "从那天起，我们每个周末都一起去图书馆复习。",
+            "pinyin": "Cóng nà tiān qǐ, wǒmen měi ge zhōumò dōu yìqǐ qù túshūguǎn fùxí.",
+            "english": "From that day on, we went to the library together to revise every weekend.",
+            "words": [
+              {
+                "hanzi": "从",
+                "pinyin": "cóng",
+                "english": "from"
+              },
+              {
+                "hanzi": "周末",
+                "pinyin": "zhōumò",
+                "english": "weekend"
+              },
+              {
+                "hanzi": "复习",
+                "pinyin": "fùxí",
+                "english": "to revise"
+              }
+            ]
+          }
+        ],
+        "questions": [
+          {
+            "question": "Why is the library so full?",
+            "options": [
+              "It is raining",
+              "Exams are coming",
+              "It is the first day of term",
+              "There is a talk"
+            ],
+            "correct": 1
+          },
+          {
+            "question": "Where does the writer put the phone?",
+            "options": [
+              "On the desk",
+              "In a locker",
+              "In a coat pocket",
+              "In a bag"
+            ],
+            "correct": 3
+          },
+          {
+            "question": "What do the two students discover at lunch?",
+            "options": [
+              "They study the same subject",
+              "They live together",
+              "They have the same phone",
+              "They come from the same city"
+            ],
+            "correct": 0
+          }
+        ]
+      }
+    ],
+    "situations": [
+      {
+        "id": "manga_canteen",
+        "title": "在食堂点餐",
+        "titlePinyin": "zài shítáng diǎncān",
+        "titleEnglish": "Ordering Between Lectures",
+        "level": 1,
+        "icon": "utensils",
+        "grad": "linear-gradient(135deg,#fbbf24,#dc2626)",
+        "speakers": {
+          "A": {
+            "name": "Server",
+            "cn": "食堂阿姨"
+          },
+          "B": {
+            "name": "Student",
+            "cn": "学生"
+          }
+        },
+        "dialogue": [
+          {
+            "sp": "A",
+            "chinese": "同学，你好！想吃什么？",
+            "pinyin": "Tóngxué, nǐ hǎo! Xiǎng chī shénme?",
+            "english": "Hello there! What would you like to eat?",
+            "words": [
+              {
+                "hanzi": "同学",
+                "pinyin": "tóngxué",
+                "english": "student (form of address)"
+              },
+              {
+                "hanzi": "想",
+                "pinyin": "xiǎng",
+                "english": "to want to"
+              },
+              {
+                "hanzi": "吃",
+                "pinyin": "chī",
+                "english": "to eat"
+              }
+            ],
+            "panel": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_canteen/p1.jpg",
+            "audio": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/audio/manga/manga_canteen/1.m4a"
+          },
+          {
+            "sp": "B",
+            "chinese": "我要一份番茄炒蛋和一碗米饭。",
+            "pinyin": "Wǒ yào yí fèn fānqié chǎo dàn hé yì wǎn mǐfàn.",
+            "english": "One tomato and egg stir-fry and a bowl of rice, please.",
+            "words": [
+              {
+                "hanzi": "一份",
+                "pinyin": "yí fèn",
+                "english": "one portion"
+              },
+              {
+                "hanzi": "番茄炒蛋",
+                "pinyin": "fānqié chǎo dàn",
+                "english": "stir-fried tomato and egg"
+              },
+              {
+                "hanzi": "一碗",
+                "pinyin": "yì wǎn",
+                "english": "a bowl of"
+              },
+              {
+                "hanzi": "米饭",
+                "pinyin": "mǐfàn",
+                "english": "rice"
+              }
+            ],
+            "panel": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_canteen/p2.jpg",
+            "audio": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/audio/manga/manga_canteen/2.m4a"
+          },
+          {
+            "sp": "A",
+            "chinese": "在这儿吃还是打包？",
+            "pinyin": "Zài zhèr chī háishi dǎbāo?",
+            "english": "Eat in or take away?",
+            "words": [
+              {
+                "hanzi": "这儿",
+                "pinyin": "zhèr",
+                "english": "here"
+              },
+              {
+                "hanzi": "还是",
+                "pinyin": "háishi",
+                "english": "or (in questions)"
+              },
+              {
+                "hanzi": "打包",
+                "pinyin": "dǎbāo",
+                "english": "to take away"
+              }
+            ],
+            "panel": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_canteen/p3.jpg",
+            "audio": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/audio/manga/manga_canteen/3.m4a"
+          },
+          {
+            "sp": "B",
+            "chinese": "打包，谢谢。我十分钟以后有课。",
+            "pinyin": "Dǎbāo, xièxie. Wǒ shí fēnzhōng yǐhòu yǒu kè.",
+            "english": "Take away, thanks. I have a class in ten minutes.",
+            "words": [
+              {
+                "hanzi": "分钟",
+                "pinyin": "fēnzhōng",
+                "english": "minute"
+              },
+              {
+                "hanzi": "以后",
+                "pinyin": "yǐhòu",
+                "english": "after; later"
+              },
+              {
+                "hanzi": "有课",
+                "pinyin": "yǒu kè",
+                "english": "to have a class"
+              }
+            ],
+            "panel": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_canteen/p4.jpg",
+            "audio": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/audio/manga/manga_canteen/4.m4a"
+          },
+          {
+            "sp": "A",
+            "chinese": "好的。要不要加个鸡腿？",
+            "pinyin": "Hǎo de. Yào bu yào jiā ge jītuǐ?",
+            "english": "OK. Would you like to add a chicken drumstick?",
+            "words": [
+              {
+                "hanzi": "要不要",
+                "pinyin": "yào bu yào",
+                "english": "do you want…?"
+              },
+              {
+                "hanzi": "加",
+                "pinyin": "jiā",
+                "english": "to add"
+              },
+              {
+                "hanzi": "鸡腿",
+                "pinyin": "jītuǐ",
+                "english": "chicken drumstick"
+              }
+            ],
+            "panel": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_canteen/p5.jpg",
+            "audio": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/audio/manga/manga_canteen/5.m4a"
+          },
+          {
+            "sp": "B",
+            "chinese": "好啊！一共多少钱？",
+            "pinyin": "Hǎo a! Yígòng duōshao qián?",
+            "english": "Sure! How much is it altogether?",
+            "words": [
+              {
+                "hanzi": "一共",
+                "pinyin": "yígòng",
+                "english": "altogether"
+              },
+              {
+                "hanzi": "多少钱",
+                "pinyin": "duōshao qián",
+                "english": "how much money"
+              }
+            ],
+            "panel": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_canteen/p6.jpg",
+            "audio": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/audio/manga/manga_canteen/6.m4a"
+          },
+          {
+            "sp": "A",
+            "chinese": "十五块。扫码还是刷卡？",
+            "pinyin": "Shíwǔ kuài. Sǎomǎ háishi shuākǎ?",
+            "english": "Fifteen yuan. Scan a code or pay by card?",
+            "words": [
+              {
+                "hanzi": "块",
+                "pinyin": "kuài",
+                "english": "yuan (spoken)"
+              },
+              {
+                "hanzi": "扫码",
+                "pinyin": "sǎomǎ",
+                "english": "to scan a QR code"
+              },
+              {
+                "hanzi": "刷卡",
+                "pinyin": "shuākǎ",
+                "english": "to pay by card"
+              }
+            ],
+            "panel": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_canteen/p7.jpg",
+            "audio": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/audio/manga/manga_canteen/7.m4a"
+          },
+          {
+            "sp": "B",
+            "chinese": "刷卡。谢谢阿姨！",
+            "pinyin": "Shuākǎ. Xièxie āyí!",
+            "english": "Card. Thank you!",
+            "words": [
+              {
+                "hanzi": "刷卡",
+                "pinyin": "shuākǎ",
+                "english": "to pay by card"
+              },
+              {
+                "hanzi": "阿姨",
+                "pinyin": "āyí",
+                "english": "auntie (friendly form of address)"
+              }
+            ],
+            "panel": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_canteen/p8.jpg",
+            "audio": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/audio/manga/manga_canteen/8.m4a"
+          }
+        ],
+        "questions": [
+          {
+            "question": "Why does the student want takeaway?",
+            "options": [
+              "The canteen is closing",
+              "There are no seats",
+              "There is a class in ten minutes",
+              "It is cheaper"
+            ],
+            "correct": 2
+          },
+          {
+            "question": "What does the student add?",
+            "options": [
+              "A chicken drumstick",
+              "Soup",
+              "Noodles",
+              "Tea"
+            ],
+            "correct": 0
+          },
+          {
+            "question": "How does the student pay?",
+            "options": [
+              "Cash",
+              "By card",
+              "By scanning a code",
+              "A friend pays"
+            ],
+            "correct": 1
+          }
+        ],
+        "cover": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_canteen/p1.jpg",
+        "free": true
+      },
+      {
+        "id": "manga_study_group",
+        "title": "加入学习小组",
+        "titlePinyin": "jiārù xuéxí xiǎozǔ",
+        "titleEnglish": "Join Our Study Group",
+        "level": 2,
+        "icon": "users",
+        "grad": "linear-gradient(135deg,#34d399,#0369a1)",
+        "speakers": {
+          "A": {
+            "name": "Chen Yu",
+            "cn": "陈雨"
+          },
+          "B": {
+            "name": "Mark",
+            "cn": "马克"
+          }
+        },
+        "dialogue": [
+          {
+            "sp": "A",
+            "chinese": "你好，我们是不是一起上历史课？",
+            "pinyin": "Nǐ hǎo, wǒmen shì bu shì yìqǐ shàng lìshǐ kè?",
+            "english": "Hi, are we in the same history class?",
+            "words": [
+              {
+                "hanzi": "是不是",
+                "pinyin": "shì bu shì",
+                "english": "is it the case that…?"
+              },
+              {
+                "hanzi": "一起",
+                "pinyin": "yìqǐ",
+                "english": "together"
+              },
+              {
+                "hanzi": "历史课",
+                "pinyin": "lìshǐ kè",
+                "english": "history class"
+              }
+            ],
+            "panel": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_study_group/p1.jpg",
+            "audio": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/audio/manga/manga_study_group/1.m4a"
+          },
+          {
+            "sp": "B",
+            "chinese": "对！我坐在你后面。我叫马克。",
+            "pinyin": "Duì! Wǒ zuò zài nǐ hòumiàn. Wǒ jiào Mǎkè.",
+            "english": "Yes! I sit behind you. I'm Mark.",
+            "words": [
+              {
+                "hanzi": "坐在",
+                "pinyin": "zuò zài",
+                "english": "to sit at"
+              },
+              {
+                "hanzi": "后面",
+                "pinyin": "hòumiàn",
+                "english": "behind"
+              },
+              {
+                "hanzi": "叫",
+                "pinyin": "jiào",
+                "english": "to be called"
+              }
+            ],
+            "panel": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_study_group/p2.jpg",
+            "audio": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/audio/manga/manga_study_group/2.m4a"
+          },
+          {
+            "sp": "A",
+            "chinese": "我叫陈雨。要不要加入我们的学习小组？",
+            "pinyin": "Wǒ jiào Chén Yǔ. Yào bu yào jiārù wǒmen de xuéxí xiǎozǔ?",
+            "english": "I'm Chen Yu. Do you want to join our study group?",
+            "words": [
+              {
+                "hanzi": "要不要",
+                "pinyin": "yào bu yào",
+                "english": "do you want to…?"
+              },
+              {
+                "hanzi": "加入",
+                "pinyin": "jiārù",
+                "english": "to join"
+              },
+              {
+                "hanzi": "学习小组",
+                "pinyin": "xuéxí xiǎozǔ",
+                "english": "study group"
+              }
+            ],
+            "panel": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_study_group/p3.jpg",
+            "audio": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/audio/manga/manga_study_group/3.m4a"
+          },
+          {
+            "sp": "B",
+            "chinese": "好啊！你们什么时候见面？",
+            "pinyin": "Hǎo a! Nǐmen shénme shíhou jiànmiàn?",
+            "english": "I'd love to! When do you meet?",
+            "words": [
+              {
+                "hanzi": "什么时候",
+                "pinyin": "shénme shíhou",
+                "english": "when"
+              },
+              {
+                "hanzi": "见面",
+                "pinyin": "jiànmiàn",
+                "english": "to meet"
+              }
+            ],
+            "panel": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_study_group/p4.jpg",
+            "audio": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/audio/manga/manga_study_group/4.m4a"
+          },
+          {
+            "sp": "A",
+            "chinese": "每个星期三下午四点，在图书馆三楼。",
+            "pinyin": "Měi ge xīngqīsān xiàwǔ sì diǎn, zài túshūguǎn sān lóu.",
+            "english": "Every Wednesday at 4 p.m., on level three of the library.",
+            "words": [
+              {
+                "hanzi": "每个",
+                "pinyin": "měi ge",
+                "english": "every"
+              },
+              {
+                "hanzi": "星期三",
+                "pinyin": "xīngqīsān",
+                "english": "Wednesday"
+              },
+              {
+                "hanzi": "图书馆",
+                "pinyin": "túshūguǎn",
+                "english": "library"
+              },
+              {
+                "hanzi": "三楼",
+                "pinyin": "sān lóu",
+                "english": "level three (UK: second floor)"
+              }
+            ],
+            "panel": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_study_group/p5.jpg",
+            "audio": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/audio/manga/manga_study_group/5.m4a"
+          },
+          {
+            "sp": "B",
+            "chinese": "没问题。不过，我的中文不太好。",
+            "pinyin": "Méi wèntí. Búguò, wǒ de Zhōngwén bú tài hǎo.",
+            "english": "No problem. My Chinese isn't very good, though.",
+            "words": [
+              {
+                "hanzi": "没问题",
+                "pinyin": "méi wèntí",
+                "english": "no problem"
+              },
+              {
+                "hanzi": "不过",
+                "pinyin": "búguò",
+                "english": "but; however"
+              },
+              {
+                "hanzi": "中文",
+                "pinyin": "Zhōngwén",
+                "english": "Chinese (language)"
+              }
+            ],
+            "panel": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_study_group/p6.jpg",
+            "audio": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/audio/manga/manga_study_group/6.m4a"
+          },
+          {
+            "sp": "A",
+            "chinese": "没关系，我们可以互相帮助。",
+            "pinyin": "Méi guānxi, wǒmen kěyǐ hùxiāng bāngzhù.",
+            "english": "That's OK, we can help each other.",
+            "words": [
+              {
+                "hanzi": "没关系",
+                "pinyin": "méi guānxi",
+                "english": "it doesn't matter"
+              },
+              {
+                "hanzi": "互相",
+                "pinyin": "hùxiāng",
+                "english": "each other"
+              },
+              {
+                "hanzi": "帮助",
+                "pinyin": "bāngzhù",
+                "english": "to help"
+              }
+            ],
+            "panel": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_study_group/p7.jpg",
+            "audio": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/audio/manga/manga_study_group/7.m4a"
+          },
+          {
+            "sp": "B",
+            "chinese": "太好了！我们加个微信吧。",
+            "pinyin": "Tài hǎo le! Wǒmen jiā ge Wēixìn ba.",
+            "english": "Great! Let's add each other on WeChat.",
+            "words": [
+              {
+                "hanzi": "太好了",
+                "pinyin": "tài hǎo le",
+                "english": "great!"
+              },
+              {
+                "hanzi": "加",
+                "pinyin": "jiā",
+                "english": "to add"
+              },
+              {
+                "hanzi": "微信",
+                "pinyin": "Wēixìn",
+                "english": "WeChat"
+              }
+            ],
+            "panel": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_study_group/p8.jpg",
+            "audio": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/audio/manga/manga_study_group/8.m4a"
+          }
+        ],
+        "questions": [
+          {
+            "question": "Which class are they in together?",
+            "options": [
+              "Maths",
+              "History",
+              "English",
+              "Music"
+            ],
+            "correct": 1
+          },
+          {
+            "question": "When does the group meet?",
+            "options": [
+              "Monday morning",
+              "Every evening",
+              "Saturday at noon",
+              "Wednesday at 4 p.m."
+            ],
+            "correct": 3
+          },
+          {
+            "question": "What is Mark worried about?",
+            "options": [
+              "His Chinese",
+              "The time",
+              "The exam",
+              "The library"
+            ],
+            "correct": 0
+          }
+        ],
+        "cover": "https://raw.githubusercontent.com/TeamDzX/hanyu-packs/main/images/manga/panels/manga_study_group/p1.jpg"
+      }
+    ],
+    "sentencesDatabase": [
+      {
+        "chinese": [
+          "这个",
+          "座位",
+          "有人",
+          "吗"
+        ],
+        "pinyin": "Zhège zuòwèi yǒu rén ma",
+        "english": "Is this seat taken?",
+        "difficulty": "easy"
+      },
+      {
+        "chinese": [
+          "要不要",
+          "一起",
+          "去",
+          "吃饭"
+        ],
+        "pinyin": "Yào bu yào yìqǐ qù chīfàn",
+        "english": "Do you want to go and eat together?",
+        "difficulty": "easy"
+      },
+      {
+        "chinese": [
+          "你的",
+          "专业",
+          "是",
+          "什么"
+        ],
+        "pinyin": "Nǐ de zhuānyè shì shénme",
+        "english": "What's your major?",
+        "difficulty": "easy"
+      },
+      {
+        "chinese": [
+          "这",
+          "门",
+          "课",
+          "难",
+          "不",
+          "难"
+        ],
+        "pinyin": "Zhè mén kè nán bu nán",
+        "english": "Is this course difficult?",
+        "difficulty": "easy"
+      },
+      {
+        "chinese": [
+          "图书馆",
+          "几点",
+          "关门"
+        ],
+        "pinyin": "Túshūguǎn jǐ diǎn guānmén",
+        "english": "What time does the library close?",
+        "difficulty": "easy"
+      },
+      {
+        "chinese": [
+          "学生",
+          "有",
+          "优惠",
+          "吗"
+        ],
+        "pinyin": "Xuésheng yǒu yōuhuì ma",
+        "english": "Is there a student discount?",
+        "difficulty": "easy"
+      },
+      {
+        "chinese": [
+          "我",
+          "在",
+          "图书馆",
+          "三楼",
+          "等",
+          "你"
+        ],
+        "pinyin": "Wǒ zài túshūguǎn sān lóu děng nǐ",
+        "english": "I'll wait for you on level three of the library",
+        "difficulty": "medium"
+      },
+      {
+        "chinese": [
+          "论文",
+          "的",
+          "截止日期",
+          "是",
+          "哪天"
+        ],
+        "pinyin": "Lùnwén de jiézhǐ rìqī shì nǎ tiān",
+        "english": "What day is the essay deadline?",
+        "difficulty": "medium"
+      },
+      {
+        "chinese": [
+          "我",
+          "可以",
+          "借",
+          "一下",
+          "你的",
+          "笔记",
+          "吗"
+        ],
+        "pinyin": "Wǒ kěyǐ jiè yíxià nǐ de bǐjì ma",
+        "english": "Could I borrow your notes?",
+        "difficulty": "medium"
+      },
+      {
+        "chinese": [
+          "教授",
+          "说",
+          "了",
+          "什么"
+        ],
+        "pinyin": "Jiàoshòu shuō le shénme",
+        "english": "What did the professor say?",
+        "difficulty": "medium"
+      },
+      {
+        "chinese": [
+          "你",
+          "考试",
+          "考",
+          "得",
+          "怎么样"
+        ],
+        "pinyin": "Nǐ kǎoshì kǎo de zěnmeyàng",
+        "english": "How did your exam go?",
+        "difficulty": "medium"
+      },
+      {
+        "chinese": [
+          "要不要",
+          "加入",
+          "我们的",
+          "学习",
+          "小组"
+        ],
+        "pinyin": "Yào bu yào jiārù wǒmen de xuéxí xiǎozǔ",
+        "english": "Do you want to join our study group?",
+        "difficulty": "medium"
+      },
+      {
+        "chinese": [
+          "我",
+          "得",
+          "去",
+          "上课",
+          "了"
+        ],
+        "pinyin": "Wǒ děi qù shàngkè le",
+        "english": "I have to go to class now",
+        "difficulty": "medium"
+      },
+      {
+        "chinese": [
+          "早上",
+          "八点",
+          "的",
+          "课",
+          "太",
+          "早",
+          "了"
+        ],
+        "pinyin": "Zǎoshang bā diǎn de kè tài zǎo le",
+        "english": "An 8 a.m. class is too early",
+        "difficulty": "medium"
+      },
+      {
+        "chinese": [
+          "熬夜",
+          "写",
+          "论文",
+          "太",
+          "累",
+          "了"
+        ],
+        "pinyin": "Áoyè xiě lùnwén tài lèi le",
+        "english": "Staying up late to write essays is exhausting",
+        "difficulty": "hard"
+      },
+      {
+        "chinese": [
+          "我",
+          "忙",
+          "得",
+          "没",
+          "时间",
+          "睡觉"
+        ],
+        "pinyin": "Wǒ máng de méi shíjiān shuìjiào",
+        "english": "I'm so busy I have no time to sleep",
+        "difficulty": "hard"
+      }
+    ]
+  }
+}

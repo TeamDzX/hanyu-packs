@@ -41,6 +41,7 @@ ORDER=(
   chinese-medicine
   space-stars
   weather-seasons
+  university-life
   street-smart
   tone-master
   parrot-talk
